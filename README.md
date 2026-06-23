@@ -12,8 +12,8 @@ A data science project analyzing the Titanic dataset to predict passenger surviv
 - Saves the best model for future use
 
 ## Results
-- Logistic Regression Accuracy: XX%
-- Random Forest Accuracy: XX%
+- Logistic Regression Accuracy: 79.88826815642458%
+- Random Forest Accuracy: 82.68156424581006%
 
 ## How to run
 1. Install dependencies: `pip install -r requirements.txt`
